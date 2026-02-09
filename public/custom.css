@@ -1,0 +1,431 @@
+/* ============================================
+   HEADER & LOGO - ING BRANDING
+   ============================================ */
+
+/* Hide Chainlit app bar/header */
+.MuiAppBar-root {
+    background-color: #FFFFFF !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+}
+
+/* Hide Chainlit logo SVG in toolbar */
+.MuiAppBar-root svg,
+.MuiToolbar-root svg {
+    display: none !important;
+}
+
+/* Replace with ING logo in header - target link */
+.MuiToolbar-root a[href="/"],
+header a {
+    background-image: url('/public/logo.png') !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center left !important;
+    padding-left: 50px !important;
+    min-width: 200px !important;
+    min-height: 40px !important;
+}
+
+/* Hide Chainlit text/branding */
+.MuiToolbar-root span,
+header span,
+.MuiTypography-h6 {
+    color: transparent !important;
+    font-size: 0 !important;
+}
+
+/* Ensure header text doesn't show */
+.MuiAppBar-root h1,
+.MuiAppBar-root h2,
+header h1,
+header h2 {
+    display: none !important;
+}
+
+/* Main header logo replacements */
+img[alt="chain logo"],
+a[href="/"] img,
+header img,
+.MuiAppBar-root img,
+.MuiToolbar-root img {
+    content: url('/public/logo.png') !important;
+    width: 40px !important;
+    height: 40px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+/* Message avatars */
+.step-avatar img,
+.message-avatar img,
+[class*="avatar"] img,
+[class*="Avatar"] img {
+    content: url('/public/logo.png') !important;
+    width: 72px !important;
+    height: 72px !important;
+    object-fit: contain !important;
+    min-width: 56px !important;
+    min-height: 56px !important;
+}
+
+/* Adjust avatar container size */
+.step-avatar,
+.message-avatar,
+[class*="avatar"],
+[class*="Avatar"] {
+    width: 76px !important;
+    height: 76px !important;
+    min-width: 76px !important;
+    min-height: 76px !important;
+}
+
+/* Catch-all for any chainlit branding images */
+img[src*="logo"],
+img[src*="chain"],
+img[src*="avatar"] {
+    content: url('/public/logo.png') !important;
+    max-width: 56px !important;
+    max-height: 56px !important;
+}
+
+
+/* ============================================
+   ING Brand Theme - DARK MODE COMPATIBLE
+   ============================================ */
+
+/* Force light background on main chat area */
+#root,
+main,
+.MuiContainer-root {
+    background-color: #FFFFFF !important;
+}
+
+/* Header bar - ING Orange gradient */
+.MuiAppBar-root,
+header {
+    background: linear-gradient(135deg, #FF6200 0%, #FF8533 100%) !important;
+    box-shadow: 0 2px 8px rgba(255, 98, 0, 0.2) !important;
+}
+
+/* Header text - white */
+.MuiToolbar-root h1,
+.MuiToolbar-root h2,
+.MuiToolbar-root p,
+.MuiToolbar-root span,
+.MuiToolbar-root div {
+    color: white !important;
+}
+
+/* Primary buttons - ING Orange */
+button[type="submit"],
+.MuiButton-contained,
+.MuiButton-containedPrimary {
+    background-color: #FF6200 !important;
+    color: white !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    text-transform: none !important;
+    padding: 10px 24px !important;
+    transition: all 0.3s ease !important;
+}
+
+button[type="submit"]:hover,
+.MuiButton-contained:hover {
+    background-color: #E55700 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(255, 98, 0, 0.3) !important;
+}
+
+/* Action buttons (Register, View Colleagues) */
+.MuiChip-root,
+button[class*="action"],
+[class*="Action"] {
+    background-color: #FF6200 !important;
+    color: white !important;
+    font-weight: 500 !important;
+    border-radius: 20px !important;
+    transition: all 0.3s ease !important;
+}
+
+.MuiChip-root:hover,
+button[class*="action"]:hover {
+    background-color: #E55700 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 8px rgba(255, 98, 0, 0.3) !important;
+}
+
+/* Links - ING Orange */
+a {
+    color: #FF6200 !important;
+    font-weight: 500 !important;
+    transition: color 0.2s ease !important;
+}
+
+a:hover {
+    color: #E55700 !important;
+}
+
+/* Assistant messages - white background with orange accent */
+.step,
+div[class*="message"]:has(.step-avatar) {
+    background-color: #FFFFFF !important;
+    border-left: 4px solid #FF6200 !important;
+    border-radius: 12px !important;
+    padding: 16px !important;
+    margin: 12px 0 !important;
+    box-shadow: 0 2px 8px rgba(255, 98, 0, 0.15) !important;
+}
+
+/* Message text - force dark color for readability */
+.step p,
+.step span,
+.step div,
+.step li,
+.step h1,
+.step h2,
+.step h3,
+.step h4,
+.step h5,
+.step h6 {
+    color: #1A1A1A !important;
+}
+
+/* User messages - light gray background */
+div[class*="user"] {
+    background-color: #F5F5F5 !important;
+    border-left: 4px solid #FF6200 !important;
+    border-radius: 12px !important;
+    padding: 16px !important;
+    margin: 12px 0 !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* User message text - force dark color */
+div[class*="user"] p,
+div[class*="user"] span,
+div[class*="user"] div {
+    color: #1A1A1A !important;
+}
+
+/* Message input area - light background */
+div[class*="input"],
+div[class*="composer"],
+form {
+    background-color: #FFFFFF !important;
+}
+
+/* Message input field */
+textarea,
+input[type="text"] {
+    background-color: #FFFFFF !important;
+    color: #1A1A1A !important;
+    border: 2px solid #E0E0E0 !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    font-size: 15px !important;
+    transition: all 0.3s ease !important;
+}
+
+textarea:focus,
+input[type="text"]:focus {
+    border-color: #FF6200 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(255, 98, 0, 0.1) !important;
+}
+
+/* Placeholder text */
+textarea::placeholder,
+input::placeholder {
+    color: #999999 !important;
+}
+
+/* Sidebar - keep dark with ING accent */
+.MuiDrawer-paper {
+    background-color: #1A1A1A !important;
+    border-right: 2px solid #FF6200 !important;
+}
+
+.MuiDrawer-paper * {
+    color: white !important;
+}
+
+.MuiDrawer-paper button:hover {
+    background-color: rgba(255, 98, 0, 0.1) !important;
+}
+
+/* Loading spinner */
+.MuiCircularProgress-root {
+    color: #FF6200 !important;
+}
+
+/* Scrollbar - ING orange */
+::-webkit-scrollbar {
+    width: 10px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: #F5F5F5 !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #FF6200 !important;
+    border-radius: 5px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #E55700 !important;
+}
+
+/* Text selection - ING orange */
+::selection {
+    background-color: #FF6200 !important;
+    color: white !important;
+}
+
+/* Code blocks - light background */
+code, pre {
+    background-color: #F5F5F5 !important;
+    color: #1A1A1A !important;
+    border: 1px solid #E0E0E0 !important;
+    border-radius: 6px !important;
+    padding: 4px 8px !important;
+}
+
+/* Cards and papers - white background */
+.MuiPaper-root {
+    background-color: #FFFFFF !important;
+    border-radius: 12px !important;
+    transition: box-shadow 0.3s ease !important;
+}
+
+.MuiPaper-root:hover {
+    box-shadow: 0 4px 16px rgba(255, 98, 0, 0.15) !important;
+}
+
+/* Smooth animations */
+.step,
+div[class*="message"] {
+    animation: fadeIn 0.3s ease !important;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer - dark */
+footer {
+    background-color: #1A1A1A !important;
+    color: #CCCCCC !important;
+    border-top: 2px solid #FF6200 !important;
+}
+
+footer a {
+    color: #FF6200 !important;
+}
+
+/* Force all text in main area to be readable */
+body,
+#root,
+main {
+    color: #1A1A1A !important;
+}
+
+
+/* ============================================
+   MAXIMUM SPECIFICITY BUTTON OVERRIDE
+   ============================================ */
+
+/* Send button - EVERY possible selector */
+button.MuiIconButton-root.MuiIconButton-sizeMedium.MuiIconButton-colorPrimary,
+button[class*="IconButton"][class*="colorPrimary"],
+.MuiIconButton-colorPrimary.MuiIconButton-sizeMedium,
+form button.MuiIconButton-root,
+button[aria-label="Send"].MuiIconButton-root {
+    background-color: #FF6200 !important;
+    background-image: none !important;
+}
+
+button.MuiIconButton-root.MuiIconButton-sizeMedium.MuiIconButton-colorPrimary svg,
+button[class*="IconButton"][class*="colorPrimary"] svg,
+.MuiIconButton-colorPrimary svg,
+button[aria-label="Send"] svg {
+    color: white !important;
+    fill: white !important;
+}
+
+button.MuiIconButton-root.MuiIconButton-sizeMedium.MuiIconButton-colorPrimary:hover {
+    background-color: #E55700 !important;
+}
+
+/* Floating buttons - scroll */
+button.MuiFab-root.MuiFab-circular.MuiFab-sizeMedium.MuiFab-primary,
+.MuiFab-root.MuiFab-circular,
+button[class*="MuiFab"] {
+    background-color: #FF6200 !important;
+    background-image: url('/public/logo.png') !important;
+    background-size: 32px !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+button.MuiFab-root svg,
+.MuiFab-circular svg {
+    display: none !important;
+}
+
+
+button#chat-submit {
+    background-color: #FF6200 !important;
+    background-image: none !important;
+}
+
+button#chat-submit svg {
+    color: white !important;
+    fill: white !important;
+}
+
+button#chat-submit:hover:not(:disabled) {
+    background-color: #E55700 !important;
+    transform: scale(1.1) !important;
+}
+
+button#chat-submit:disabled {
+    opacity: 0.5 !important;
+}
+
+
+/* ============================================
+   Header Chainlit Logo - Replace with ING
+   ============================================ */
+
+/* Hide the default Chainlit logo */
+header a[href="/"] svg,
+header svg[viewBox*="0 0"] {
+    display: none !important;
+}
+
+/* Add ING logo in its place */
+header a[href="/"]::before {
+    content: '' !important;
+    display: inline-block !important;
+    width: 32px !important;
+    height: 32px !important;
+    background-image: url('/public/logo.png') !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    margin-right: 8px !important;
+}
+
+/* Make sure the link container can show the logo */
+header a[href="/"] {
+    display: flex !important;
+    align-items: center !important;
+}

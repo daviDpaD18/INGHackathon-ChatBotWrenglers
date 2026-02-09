@@ -1,0 +1,34 @@
+{
+  "useful_links": [
+    {
+      "name": "Standby Calendar",
+      "description": "Standby Calendar for on-call.",
+      "link": "https://orangesharing.com/spaces/PFX/pages/856537845/PRUN+Standby+Calendar"
+    },
+    {
+      "name": "RTK",
+      "description": "Tool used to monitor the Profile platform using Grafana and Prometheus.",
+      "link": "https://dcr.rtk2.mdpl.ing.net/"
+    },
+    {
+      "name": "IAT",
+      "description": "IAT is the ING Alert Transporter which automates the alerting process to ensure that the right people are notified in real time.",
+      "link": "https://iat.ing.net/"
+    },
+    {
+      "name": "Cloud Atlas",
+      "description": "Cloud Atlas is a platform with a fast and easy-to-use web interface from which you can manage your EAGN and IPC resources.",
+      "link": "https://cloud.atlas.ing.net/"
+    },
+    {
+      "name": "UAC",
+      "description": "Universal Automation Center (UAC) is a real-time IT automation platform designed to centrally manage and orchestrate tasks and processes across hybrid IT environments, from on-prem to the cloud.",
+      "link": "https://uac-prd.ic.ing.net:8443/uc/"
+    },
+    {
+      "name": "SOLLAR",
+      "description": "SollAR is a centralized store of all authorization definitions with automated delivery of designed authorization and easy access to Soll content definition.",
+      "link": "https://sollar.iam.ing.net/"
+    }
+  ]
+}

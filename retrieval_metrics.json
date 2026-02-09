@@ -1,0 +1,27 @@
+{
+  "total_queries": 3,
+  "correct_top1": 3,
+  "correct_in_top3": 3,
+  "correct_in_top5": 3,
+  "avg_mrr": 1.0,
+  "details": [
+    {
+      "query": "How do I set up PostgreSQL replication?",
+      "relevant_chunks_found": 5,
+      "first_relevant_rank": 1
+    },
+    {
+      "query": "What are UNIX best practices?",
+      "relevant_chunks_found": 4,
+      "first_relevant_rank": 1
+    },
+    {
+      "query": "Database backup",
+      "relevant_chunks_found": 5,
+      "first_relevant_rank": 1
+    }
+  ],
+  "top1_precision": 1.0,
+  "top3_precision": 1.0,
+  "top5_precision": 1.0
+}

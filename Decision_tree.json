@@ -1,0 +1,101 @@
+{
+  "start": {
+    "text": "Is incident declared?",
+    "branches": {
+      "No": {
+        "text": "Continue normal monitoring"
+      },
+      "Yes": {
+        "text": "Is impact on Core Banking / Hubs RO / Orange Sharing 3.0?",
+        "branches": {
+          "Yes": {
+            "text": "Is primary server degraded?",
+            "branches": {
+              "Technical testing": {
+                "text": "Technical testing",
+                "next": {
+                  "text": "Functional issues",
+                  "next": {
+                    "text": "Backend will investigate and fix the issue"
+                  }
+                }
+              },
+              "Functional issues": {
+                "text": "Functional issues",
+                "next": {
+                  "text": "Backend will investigate and fix the issue"
+                }
+              },
+              "Network / Firewalls": {
+                "text": "Network / firewall issue – all servers affected (not only primary)",
+                "next": null
+              },
+              "Ransomware": {
+                "text": "Ransomware – NL is currently looking for a solution",
+                "next": null
+              },
+              "Completely down / unreachable": {
+                "text": "Is secondary server healthy & synchronized?",
+                "branches": {
+                  "No": {
+                    "text": "Try restoring replication/synchronization. If still not OK → escalate to L3/FIS"
+                  },
+                  "Yes": {
+                    "text": "Failover eligibility check passed – request approval from IC",
+                    "next": {
+                      "text": "Approval obtained?",
+                      "branches": {
+                        "No": {
+                          "text": "Failover not authorized"
+                        },
+                        "Yes": {
+                          "text": "Initiate failover",
+                          "next": {
+                            "text": "Did failover succeed?",
+                            "branches": {
+                              "No": {
+                                "text": "Escalate to disaster recovery mode"
+                              },
+                              "Yes": {
+                                "text": "Proceed with validation & monitoring",
+                                "next": {
+                                  "text": "Any functional issues?",
+                                  "branches": {
+                                    "Yes": {
+                                      "text": "BA team will investigate and fix"
+                                    },
+                                    "No": {
+                                      "text": "Notify stakeholders and complete documentation",
+                                      "next": {
+                                        "text": "Primary server restored?",
+                                        "branches": {
+                                          "Yes": {
+                                            "text": "Schedule failback after replication restored"
+                                          },
+                                          "No": {
+                                            "text": "Continue operating on secondary server"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "No": {
+            "text": "Incident not impacting critical systems – continue monitoring"
+          }
+        }
+      }
+    }
+  }
+}

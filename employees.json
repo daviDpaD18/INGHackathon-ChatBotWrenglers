@@ -1,0 +1,196 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "role": "Database Engineer",
+    "skills": [
+      "postgresql",
+      "mysql",
+      "replication",
+      "backup",
+      "performance tuning",
+      "optimization"
+    ],
+    "projects": [
+      "PostgreSQL replication for payments system",
+      "Database performance tuning for reporting"
+    ],
+    "bio": "10+ years in production database operations, specializes in high-availability systems.",
+    "contact": "alice.johnson@example.com",
+    "on_call": false
+  },
+  {
+    "id": 2,
+    "name": "Carlos Mendes",
+    "role": "Site Reliability Engineer",
+    "skills": [
+      "kubernetes",
+      "monitoring",
+      "disaster recovery",
+      "linux",
+      "automation"
+    ],
+    "projects": [
+      "Disaster recovery runbook creation",
+      "Kubernetes platform migration"
+    ],
+    "bio": "SRE focused on reliability engineering and incident response.",
+    "contact": "carlos.mendes@example.com",
+    "on_call": true
+  },
+  {
+    "id": 3,
+    "name": "Priya Kapoor",
+    "role": "Application Engineer",
+    "skills": [
+      "gtm",
+      "messaging",
+      "java",
+      "message recovery",
+      "integration"
+    ],
+    "projects": [
+      "GT.M integration implementation",
+      "Automated message recovery procedure"
+    ],
+    "bio": "Specializes in middleware and message processing systems.",
+    "contact": "priya.kapoor@example.com",
+    "on_call": false
+  },
+  {
+    "id": 4,
+    "name": "David Chen",
+    "role": "Platform Engineer",
+    "skills": [
+      "unix",
+      "linux",
+      "system administration",
+      "shell scripting",
+      "infrastructure"
+    ],
+    "projects": [
+      "Unix system hardening",
+      "Infrastructure-as-Code migration"
+    ],
+    "bio": "Expert in UNIX/Linux systems and infrastructure automation.",
+    "contact": "david.chen@example.com",
+    "on_call": false
+  },
+  {
+    "id": 5,
+    "name": "Sarah Williams",
+    "role": "DevOps Engineer",
+    "skills": [
+      "docker",
+      "postgresql",
+      "backup strategies",
+      "monitoring",
+      "deployment"
+    ],
+    "projects": [
+      "Docker containerization of legacy systems",
+      "Automated backup validation"
+    ],
+    "bio": "Focuses on DevOps practices and deployment automation.",
+    "contact": "sarah.williams@example.com",
+    "on_call": false
+  },
+  {
+    "id": 6,
+    "name": "David Paduretu",
+    "role": "Ops Engineer",
+    "skills": [
+      "gtm",
+      "replication",
+      "profile"
+    ],
+    "projects": [],
+    "bio": "",
+    "contact": "david.paduretu@example.com",
+    "added_at": "2026-02-09T00:28:51.694216",
+    "on_call": true
+  },
+  {
+    "id": 7,
+    "name": "Mihai Manescu",
+    "role": "PM",
+    "skills": [
+      "failover",
+      "dr",
+      "journaling extensions",
+      "alias variable extensions"
+    ],
+    "projects": [],
+    "bio": "",
+    "contact": "mihai.manescu@example.com",
+    "added_at": "2026-02-09T00:32:45.015882",
+    "on_call": false
+  },
+  {
+    "id": 8,
+    "name": "Adrian  Stroe",
+    "role": "Ops Engineer",
+    "skills": [
+      "backup",
+      "pipelines",
+      "restore"
+    ],
+    "projects": [
+      "AMS Api"
+    ],
+    "bio": "",
+    "contact": "adrian.stroe@example.com",
+    "added_at": "2026-02-09T09:55:42.294973",
+    "on_call": false
+  },
+  {
+    "id": 9,
+    "name": "Eugen Busu",
+    "role": "chapter lead",
+    "skills": [
+      "decision tree"
+    ],
+    "projects": [
+      "platform services"
+    ],
+    "bio": "",
+    "contact": "eugen.busu@example.com",
+    "on_call": true,
+    "added_at": "2026-02-09T12:41:21.712105"
+  },
+  {
+    "id": 10,
+    "name": "Oliver Stan",
+    "role": "Chapter Lead",
+    "skills": [
+      "gtm",
+      "profile",
+      "failover"
+    ],
+    "projects": [
+      "Platform Services"
+    ],
+    "bio": "",
+    "contact": "oliver.stan@example.com",
+    "on_call": true,
+    "added_at": "2026-02-09T14:12:41.111047"
+  },
+  {
+    "id": 11,
+    "name": "Ion Andrei",
+    "role": "Ops Engineer",
+    "skills": [
+      "gtm",
+      "profile",
+      "bash",
+      "replication"
+    ],
+    "projects": [
+      "Platform Services"
+    ],
+    "bio": "",
+    "contact": "andrei.ion@example.com",
+    "on_call": true,
+    "added_at": "2026-02-09T14:24:04.535795"
+  }
+]
